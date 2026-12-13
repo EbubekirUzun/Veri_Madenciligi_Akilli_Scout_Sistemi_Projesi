@@ -1,0 +1,1 @@
+# Veri_Madenciligi_Akilli_Scout_Sistemi_Projesi
