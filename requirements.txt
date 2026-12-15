@@ -1,0 +1,28 @@
+# ============================================================
+# Akıllı Scout Sistemi - Çekirdek bağımlılıklar (Python 3.11+)
+# Örnek veriyle (MVP / hızlı test) tüm sistemi çalıştırmak için yeterlidir.
+# Canlı veri çekimi için ayrıca: pip install -r requirements-live.txt
+# ============================================================
+
+# Veri işleme & depolama
+pandas>=2.1
+numpy>=1.26
+pyarrow>=14.0
+SQLAlchemy>=2.0
+
+# Veri madenciliği & ML
+scikit-learn>=1.3
+scipy>=1.11
+
+# Scraping (temel katman)
+requests>=2.31
+beautifulsoup4>=4.12
+lxml>=5.0
+
+# Görselleştirme & arayüz & dışa aktarım
+streamlit>=1.32
+plotly>=5.18
+openpyxl>=3.1
+
+# Test
+pytest>=8.0

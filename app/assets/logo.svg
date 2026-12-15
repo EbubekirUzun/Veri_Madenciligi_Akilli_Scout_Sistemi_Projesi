@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 208 40" width="208" height="40">
+  <g fill="none" stroke="#9FE0C3" stroke-width="1.6" stroke-linejoin="round">
+    <path d="M20 3 36 14.8 29.9 33.7 10.1 33.7 4 14.8Z" opacity=".55"/>
+    <path d="M20 8 31 16.5 25 28 12 31 10.5 17Z" fill="#2E9E74" fill-opacity=".75"/>
+  </g>
+  <text x="46" y="27" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">Akıllı Scout</text>
+</svg>

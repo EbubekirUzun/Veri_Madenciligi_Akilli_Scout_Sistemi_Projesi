@@ -1,0 +1,6 @@
+# Canlı veri çekimi + opsiyonel analiz paketleri
+-r requirements.txt
+soccerdata>=1.8        # FBref + Understat entegrasyonu
+playwright>=1.40       # Dinamik sayfalar (kurulumdan sonra: python -m playwright install chromium)
+umap-learn>=0.5        # Opsiyonel: UMAP boyut indirgeme
+mplsoccer>=1.2         # Opsiyonel: saha/radar görselleştirme

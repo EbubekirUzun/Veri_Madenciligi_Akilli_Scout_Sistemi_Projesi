@@ -1,0 +1,36 @@
+# Akıllı Scout Sistemi teması: açık zemin, koyu çim yeşili kenar çubuğu
+[theme]
+base = "light"
+primaryColor = "#0B6B4B"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F2"
+textColor = "#14211C"
+linkColor = "#0B6B4B"
+borderColor = "#DCE5DF"
+font = "Barlow:https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&display=swap"
+headingFont = "'Barlow Semi Condensed':https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@600;700&display=swap"
+headingFontSizes = ["36px", "26px", "21px", "18px", "16px", "14px"]
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+metricValueFontSize = "1.7rem"
+metricValueFontWeight = 600
+baseRadius = "0.6rem"
+showSidebarBorder = false
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+dataframeHeaderBackgroundColor = "#F1F5F2"
+dataframeHeaderTextColor = "#3F5249"
+dataframeBorderColor = "#DCE5DF"
+chartCategoricalColors = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
+
+[theme.sidebar]
+backgroundColor = "#0F2E24"
+secondaryBackgroundColor = "#1B4234"
+codeBackgroundColor = "#1B4234"
+textColor = "#EAF3EE"
+codeTextColor = "#EAF3EE"
+borderColor = "#34604F"
+primaryColor = "#2E9E74"
+linkColor = "#9FE0C3"
+
+[browser]
+gatherUsageStats = false

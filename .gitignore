@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Üretilen dosyalar (pipeline yeniden oluşturur)
+cache/
+storage/
+outputs/
+
+# Veri: yalnızca projenin kullandığı 3 dosya repoda tutulur
+datasets/**
+!datasets/
+!datasets/archive/
+!datasets/archive/players_data-2024_2025.csv
+!datasets/transfermarkt-datasets/
+!datasets/transfermarkt-datasets/players.csv.gz
+!datasets/transfermarkt-datasets/player_valuations.csv.gz
+
+# Ortam / editör
+.env
+.streamlit/secrets.toml
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
